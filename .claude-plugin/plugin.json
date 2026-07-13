@@ -1,0 +1,12 @@
+{
+  "name": "prompt-patterns",
+  "description": "200 reusable AI prompt patterns in 10 families, packaged as Agent Skills — framing, reasoning, evidence grounding, writing, critique, planning, teaching, data/coding, agentic orchestration, and conceptual frameworks, plus a prompt-architect router skill.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Aeron Zentner"
+  },
+  "homepage": "https://github.com/aeron100/prompt-patterns",
+  "repository": "https://github.com/aeron100/prompt-patterns",
+  "license": "MIT",
+  "keywords": ["prompting", "prompt-engineering", "prompt-patterns", "agent-skills", "skills"]
+}
